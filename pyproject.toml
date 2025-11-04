@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "timer"
+version = "0.0.1"
+description = "A tiny timer utility package"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{name = "Antenh Kibret", email = "antenhkibret@gmail.com"}]
+license = {text = "MIT"}
+keywords = ["timer", "benchmark"]
+classifiers = ["Programming Language :: Python :: 3"]
+dependencies = []
+
+[project.scripts]
+timer = "timer.cli:main"
